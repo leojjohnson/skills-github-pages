@@ -1,4 +1,4 @@
 ---
-title: hii
+hii
 ---
 beginner coder
